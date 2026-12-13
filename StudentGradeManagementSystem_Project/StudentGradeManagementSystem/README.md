@@ -24,7 +24,7 @@ java StudentGradeManagementSystem
 - Student: Javi Delgadillo
 - Course/Section: CS155
 - Instructor: Indranil Roy
-- GitHub repository: [Paste repository URL here]
+- GitHub repository: https://github.com/javierpfft/Final-Project-CS155/tree/main/StudentGradeManagementSystem_Project/StudentGradeManagementSystem 
 
 ## Data structure
 The program uses `studentNames` and `studentGrades`. The values at matching indexes belong to the same student. No ArrayList, HashMap, database, or multidimensional arrays are used.
